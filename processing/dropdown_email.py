@@ -16,11 +16,12 @@ if sys.argv[1:2] == ["ok"]:
     if job == "stars":
         steps = [
             "Open it in Excel or LibreOffice Calc.",
-            "For each product, choose from the AASHE columns that apply (Organic, Animal Welfare, "
-            "Environment, Labor, Small Producers, Seafood). Fill in every column that applies; "
-            "a product is counted once toward the STARS share. The AASHE Lookup sheet lists the "
-            "STARS categories each option meets.",
-            "Optionally fill in Plant Based (y or 1-4) and Explanation. The Notes sheet explains them. "
+            "For each product that is sustainably or ethically produced, choose one option in the column "
+            "AASHE STARS 3.1 basis: one that you have evidence for. One is enough. The AASHE Lookup sheet "
+            "describes the options and their limits. \"Other\" earns no points.",
+            "Check that the worksheet has a column with the amount spent on each line, headed Spend (or a "
+            "usual invoice heading such as Extended Price). STARS measures spending, so nothing is scored without it.",
+            "Optionally fill in Plant Based (y) and Explanation. The Notes sheet explains them. "
             "Leave cells blank where nothing applies.",
         ]
     else:
@@ -31,7 +32,10 @@ if sys.argv[1:2] == ["ok"]:
             "explains each column.",
             "In the first row only, choose Program year and Nutrition checklist points (%) "
             "(the last two columns).",
-            "Optionally fill in Plant Based (y or 1-4) and Explanation. Leave cells blank where "
+            "Check that the worksheet has a column with the amount spent on each line, headed Spend (or a "
+            "usual invoice heading such as Extended Price). Most Anchors in Action targets are shares of spending; "
+            "without it, the results are estimates from weights.",
+            "Optionally fill in Plant Based (y) and Explanation. Leave cells blank where "
             "nothing applies.",
         ]
     steps += ["Save the file, keeping it as .xlsx.",
