@@ -241,8 +241,8 @@
             Anchors in Action &middot; GFPP
         </span>
         <h1>Add Anchors in Action dropdowns</h1>
-        <p class="lede">Upload a food purchasing worksheet and we'll email it back with dropdown columns for the Good Food Purchasing Program values. Fill them in, then upload the completed sheet to get your results with the Anchors in Action shares and targets.</p>
-        <p class="notice warn caveat" role="note"><strong>Note:</strong> This process is experimental. It has not been reviewed and approved for use as part of compliance with an Anchors in Action (AiA) values-based food procurement analysis. One major difference is that it typically measures relative to weights and/or calories purchased rather than expenditures.</p>
+        <p class="lede">Upload a food purchasing worksheet and we'll email it back with dropdown columns for the Good Food Purchasing Program values. Fill them in, then upload the completed sheet to get your results with the Anchors in Action shares and targets. <strong>Include a column with the amount spent on each line</strong>, headed Spend (or a usual invoice heading such as Extended Price), because most Anchors in Action targets are shares of spending.</p>
+        <p class="notice warn caveat" role="note"><strong>Note:</strong> This process is experimental. It has not been reviewed and approved for use as part of compliance with an Anchors in Action (AiA) values-based food procurement analysis. Shares and targets are measured by spending when the worksheet has a column with the amount spent; otherwise they are estimated from weights.</p>
         <ol class="flow" aria-label="How reporting works">
             <li class="here">1. Add dropdowns (this page)</li>
             <li class="arrow" aria-hidden="true">&rarr;</li>
@@ -370,7 +370,7 @@
                 <ol>
                     <li>Fill in the dropdowns that apply. Leave the rest blank, including Plant Based, unless you want to mark products yourself: AI judges each blank row and flags any that may need review.</li>
                     <li>Upload the completed sheet at <a href="index.html">Food Impact Analysis</a>.</li>
-                    <li>Your results include each GFPP value's share by level, compared with the targets for your program year.</li>
+                    <li>Your results include each GFPP value's share by level, by spending and by weight, compared with the targets for your program year, plus the land, water and carbon impacts worked out from weights.</li>
                 </ol>
             </section>
         </div>
@@ -390,7 +390,7 @@
         // that already has one of them can't be prepared again.
         const ADDED_HEADINGS = ["AW food group", "AW", "Env", "No routine antibiotics (y-cert or y)", "Labor", "Local (GFPP level)", "Social Impact Supplier", "Program year", "Nutrition checklist points (%)", "Plant Based (enter y if yes)", "Explanation (optional)"];
         // Headings the other job adds, to mention (not block) when a sheet already has them.
-        const OTHER_HEADINGS = ["AASHE Organic", "AASHE Animal Welfare", "AASHE Environment", "AASHE Labor", "AASHE Small and also ethical or sustainable producers", "AASHE Seafood", "Local Credit (enter y if yes)", "Social Impact Supplier (enter y if yes)"];
+        const OTHER_HEADINGS = ["AASHE STARS 3.1 basis"];
         const OTHER_NAME = 'AASHE STARS';
 
         const WORKER_URL = 'https://csv-processor.peter-cnudde.workers.dev';
