@@ -11,6 +11,10 @@ SITE = "https://pcnudde.github.io/food-impact/"
 job = os.environ.get("JOB_TYPE", "")
 name = "AASHE STARS" if job == "stars" else "Anchors in Action"
 page = f"{SITE}{job}.html"
+PLANT_BASED_STEP = (
+    "Optionally fill in Plant Based (y) where appropriate. But that can also be left empty, in which case the "
+    "code will decide for each product and show its decisions in your results. Also, optionally, fill in the "
+    "Explanation field in reference to any of the columns where additional detail may be helpful.")
 
 if sys.argv[1:2] == ["ok"]:
     if job == "stars":
@@ -21,8 +25,7 @@ if sys.argv[1:2] == ["ok"]:
             "describes the options and their limits. \"Other\" earns no points.",
             "Check that the worksheet has a column with the amount spent on each line, headed Spend (or a "
             "usual invoice heading such as Extended Price). STARS measures spending, so nothing is scored without it.",
-            "Optionally fill in Plant Based (y) and Explanation. The Notes sheet explains them. "
-            "Leave cells blank where nothing applies.",
+            PLANT_BASED_STEP,
         ]
     else:
         steps = [
@@ -35,8 +38,7 @@ if sys.argv[1:2] == ["ok"]:
             "Check that the worksheet has a column with the amount spent on each line, headed Spend (or a "
             "usual invoice heading such as Extended Price). Most Anchors in Action targets are shares of spending; "
             "without it, the results are estimates from weights.",
-            "Optionally fill in Plant Based (y) and Explanation. Leave cells blank where "
-            "nothing applies.",
+            PLANT_BASED_STEP,
         ]
     steps += ["Save the file, keeping it as .xlsx.",
               f"Upload the saved file at {SITE} to get your food impact results with the {name} shares."]
