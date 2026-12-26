@@ -1,4 +1,4 @@
-pandas
+pandas<4
 openai
 backoff
 papermill
